@@ -1,27 +1,27 @@
 #Brute Force Approach
-# nums = [2, 7, 11, 15]
-# target = 9
+nums = [2, 7, 11, 15]
+target = 9
 
-# for i in range(len(nums)):
-#     for j in range(i + 1, len(nums)):
-#         if nums[i] + nums[j] == target:
-#             print("[", i,",", j, "]")
-#         else:
-#             continue
+for i in range(len(nums)):
+    for j in range(i + 1, len(nums)):
+        if nums[i] + nums[j] == target:
+            print("[", i,",", j, "]")
+        else:
+            continue
 
 #---------------------------------------------
 
 
 #Hash Map Approach
-# nums = [2, 7, 11, 15]
-# target = 9
-# new_map = {}
+nums = [2, 7, 11, 15]
+target = 9
+new_map = {}
 
-# for i in range(len(nums)):
-#     complement = target - nums[i]
-#     if complement in new_map:
-#         print([new_map[complement], i])
-#     new_map[nums[i]] = i
+for i in range(len(nums)):
+    complement = target - nums[i]
+    if complement in new_map:
+        print([new_map[complement], i])
+    new_map[nums[i]] = i
 
     
 #---------------------------------------------
